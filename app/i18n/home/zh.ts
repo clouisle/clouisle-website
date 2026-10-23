@@ -12,7 +12,6 @@ export const zh: HomeTranslations = {
   hero: {
     tagline: "想得到的 做得到的 都在这里",
     download: "体验演示",
-    trialNote: "100% 开源，免费使用。",
     watchVideo: "观看视频",
   },
   useCases: {

@@ -12,7 +12,6 @@ export const en: HomeTranslations = {
   hero: {
     tagline: "Think it Do it All in one place",
     download: "Try Demo",
-    trialNote: "100% open source & free to use.",
     watchVideo: "Watch the video",
   },
   useCases: {

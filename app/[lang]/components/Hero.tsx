@@ -36,7 +36,6 @@ export default function Hero({ t, lang = "en", onWatchVideo }: HeroProps) {
         >
           {t.hero.download} <ArrowRightIcon />
         </a>
-        <p className="trial-note">{t.hero.trialNote}</p>
       </div>
       <button className="hero-video-button" type="button" onClick={onWatchVideo}>
         <span className="hero-video-play" aria-hidden="true"><span className="play-icon" /></span>

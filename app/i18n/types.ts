@@ -12,7 +12,6 @@ export type HomeTranslations = {
   hero: {
     tagline: string;
     download: string;
-    trialNote: string;
     watchVideo: string;
   };
   useCases: {

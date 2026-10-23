@@ -79,7 +79,6 @@ img { display: block; max-width: 100%; }
 .hero-tagline { max-width: 420px; margin: 22px 0 21px; font-size: clamp(21px, 1.75vw, 30px); line-height: 1.12; }
 .hero-download { min-width: 280px; height: 56px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; border-radius: 14px; color: #000; background: #fff; font-size: 18px; font-weight: 600; transition: transform .18s ease, opacity .18s ease; }
 .hero-download:hover { opacity: .9; transform: scale(.98); }
-.trial-note { margin: 12px 0 0; color: rgba(255,255,255,.42); font-size: 12px; }
 .hero-video-button { position: relative; z-index: 1; align-self: center; margin: 0 0 56px; display: inline-flex; align-items: center; gap: 12px; padding: 9px 20px 9px 12px; border: 1px solid rgba(255,255,255,.16); border-radius: 999px; color: #fff; background: rgba(0,0,0,.66); box-shadow: 0 8px 30px -8px rgba(0,0,0,.6); backdrop-filter: blur(12px); font-size: 16px; font-weight: 600; transition: transform .18s ease, background .18s ease; }
 .hero-video-button:hover { background: rgba(0,0,0,.86); transform: translateY(-2px); }
 .hero-video-play { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.25); }
