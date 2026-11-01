@@ -198,7 +198,7 @@ export const zh: HelpPageTranslations = {
   },
   support: {
     eyebrow: "仍然没解决？",
-    title: "和真人聊聊。",
+    title: "和我们交流。",
     description: "不是所有问题都适合写进 FAQ。选择最符合你情况的入口，我们会把它转给合适的人。",
     routes: [
       {

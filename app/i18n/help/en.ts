@@ -200,7 +200,7 @@ export const en: HelpPageTranslations = {
   },
   support: {
     eyebrow: "STILL STUCK?",
-    title: "Talk to a person.",
+    title: "Talk with us.",
     description:
       "Not everything fits in an FAQ. Pick the route that matches your situation and we'll get it to the right place.",
     routes: [
