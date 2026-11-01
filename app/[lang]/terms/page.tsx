@@ -24,7 +24,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const t = translations[lang].termsPage;
-  const groupStarts = [0, 2, 4];
+  const groupStarts = [0, 2, 4, 7];
   const groups = groupStarts.map((start, index) => ({
     heading: t.sections[start].title,
     sections: t.sections.slice(start, groupStarts[index + 1] ?? t.sections.length),

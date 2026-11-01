@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Locale, Translations } from "../../i18n/translations";
-import { assetUrl } from "../../seo";
+import { assetUrl, CONTACT_URL } from "../../seo";
 
 type SiteFooterProps = {
   t: Translations;
@@ -23,6 +23,7 @@ function FooterLink({ lang, label }: { lang: Locale; label: string }) {
   if (isSecurity) return <Link href={`/${lang}/security`}>{label}</Link>;
   if (normalized === "help" || label === "帮助") return <Link href={`/${lang}/help`}>{label}</Link>;
   if (normalized === "mail" || label === "邮箱") return <a href="mailto:yunhai@yhnotes.com">{label}</a>;
+  if (normalized === "early birds program" || label === "早期用户计划") return <a href={CONTACT_URL} target="_blank" rel="noopener noreferrer">{label}</a>;
   if (normalized === "github") return <a href="https://github.com/clouisle" target="_blank" rel="noopener noreferrer">{label}</a>;
   if (normalized === "status" || label === "状态") return <a href="https://status.yhnotes.com" target="_blank" rel="noopener noreferrer">{label}</a>;
   if (normalized === "clouisle") return <a href="https://github.com/clouisle/Clouisle" target="_blank" rel="noopener noreferrer">{label}</a>;

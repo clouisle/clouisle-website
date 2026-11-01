@@ -90,7 +90,7 @@ Visibility turns security into a shared practice. When change can be understood,
     },
     {
       question: "How can administrators investigate a change?",
-      answer: "The admin console records resource operations, actors, and change snapshots, and supports filtering by event, user, team, and time. Notifications can be delivered in-product or through email, DingTalk, WeCom, Feishu, Slack, or Webhook.",
+      answer: "The admin console records resource operations, actors, and change snapshots, and supports filtering by event, user, team, and time. Notifications can be delivered in-product or through email, Feishu, or Webhook.",
     },
   ],
 };

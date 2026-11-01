@@ -19,7 +19,7 @@ Your information should stay in a context you understand. Clear ownership and cl
       title: "Information you put into Clouisle",
       content: `Clouisle handles the information needed to provide the workspace and the AI capabilities you choose to use.
 Account and profile details, such as your name, email address, and team membership. Prompts, conversations, files, knowledge bases, and other content you or your team add. Configuration for agents, workflows, models, tools, and connected services. Technical information such as sign-in events, usage records, and error reports needed to operate and protect the service.
-**For a self-hosted installation, your administrator determines the infrastructure and storage used for this information.** For a hosted service, Clouisle processes it to provide the service under the applicable agreement.`,
+**For a self-hosted installation, your administrator determines the infrastructure and storage used for this information.** Where we provide a hosted service, Clouisle processes it under the applicable agreement to deliver that service.`,
     },
     {
       id: "use-of-information",
@@ -40,7 +40,7 @@ A connection is a choice, not a default audience. Keep the destination, purpose,
       id: "sharing-and-disclosure",
       title: "When information is shared",
       content: `Information is available to the people and systems that need it for the workspace to operate, within the boundaries set by the team.
-Your teammates and workspace administrators, according to the permissions and sharing choices in effect. Model providers and connected tools when a person or workflow sends them the relevant context. Service providers that help operate, secure, or support a hosted Clouisle service. Authorities or other parties when disclosure is required by applicable law or needed to protect people and the service.
+Your teammates and workspace administrators, according to the permissions and sharing choices in effect. Model providers and connected tools when a person or workflow sends them the relevant context. Service providers that help operate, secure, or support the service when we provide it as a hosted offering. Authorities or other parties when disclosure is required by applicable law or needed to protect people and the service.
 **Clouisle does not sell workspace content or personal information.** A private conversation does not become visible to a team just because it exists in the same workspace.`,
     },
     {
@@ -48,7 +48,7 @@ Your teammates and workspace administrators, according to the permissions and sh
       title: "Retention and security",
       content: `Keeping information private also means keeping it only as long as it has a clear purpose and protecting it while it is in use.
 Retention depends on the type of information, the workspace configuration, and the legal or operational requirements that apply. Workspace administrators can set local retention rules where the deployment supports them, and can remove content when it is no longer needed.
-Clouisle uses access controls, authenticated sessions, audit records, and appropriate technical safeguards to protect information. Self-hosted customers are responsible for the security of the infrastructure they operate; hosted services are protected according to their service configuration and agreement.
+Clouisle uses access controls, authenticated sessions, audit records, and appropriate technical safeguards to protect information. Self-hosted customers are responsible for the security of the infrastructure they operate; a hosted offering is protected according to its service configuration and agreement.
 Security and privacy reinforce each other. The right people should have the right access, for the right amount of time, with changes that can be understood later.`,
     },
     {
@@ -62,7 +62,7 @@ Review and update the account information associated with you. Choose what to sh
       id: "changes-and-questions",
       title: "Changes and questions",
       content: `Privacy practices can change as Clouisle and its services develop. We will update this page when the way information is handled changes in a material way, and the version presented with your workspace is the one to rely on for that deployment.
-For questions about a hosted Clouisle service, contact the Clouisle team through your support channel. For a self-hosted workspace, start with the administrator who manages that installation.
+For questions about a hosted offering, where available, contact the Clouisle team through your support channel. For a self-hosted workspace, start with the administrator who manages that installation.
 Privacy works best when it is part of the conversation. Ask what is connected, who can see it, and how long it needs to stay before the work begins.`,
     },
   ],

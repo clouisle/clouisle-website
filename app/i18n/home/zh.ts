@@ -11,7 +11,7 @@ export const zh: HomeTranslations = {
   },
   hero: {
     tagline: "想得到的 做得到的 都在这里",
-    download: "体验演示",
+    download: "预约演示",
     watchVideo: "观看视频",
   },
   useCases: {
@@ -116,7 +116,7 @@ export const zh: HomeTranslations = {
       {
         question: "智能体、工作流和现有业务系统如何协同？",
         answer:
-          "智能体负责理解目标、规划步骤、检索知识和调用工具；工作流负责把明确流程编排为可重复执行的步骤。Clouisle 还可以连接内部 REST API、数据库、代码仓、文件与业务系统，并通过 Webhook 接入现有自动化链路。",
+          "智能体负责理解目标、规划步骤、检索知识和调用工具；工作流负责把明确流程编排为可重复执行的步骤。Clouisle 还可以对接内部 REST API、数据库查询与文件处理，通过 Skills 导入 Git 仓库，并通过 Webhook 接入现有自动化链路。",
       },
       {
         question: "如何管理团队权限，个人工作能和团队协作共存吗？",

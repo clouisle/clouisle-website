@@ -11,7 +11,7 @@ export const en: HomeTranslations = {
   },
   hero: {
     tagline: "Think it Do it All in one place",
-    download: "Try Demo",
+    download: "Book a demo",
     watchVideo: "Watch the video",
   },
   useCases: {
@@ -115,7 +115,7 @@ export const en: HomeTranslations = {
       {
         question: "How do agents, workflows, and existing business systems work together?",
         answer:
-          "Agents understand goals, plan steps, retrieve knowledge, and call tools; workflows turn defined processes into repeatable steps. Clouisle can also connect to internal REST APIs, databases, code repositories, files, and business systems, and join existing automation through Webhooks.",
+          "Agents understand goals, plan steps, retrieve knowledge, and call tools; workflows turn defined processes into repeatable steps. Clouisle can also connect to internal REST APIs, database queries, and file processing, import Skills from Git repositories, and join existing automation through Webhooks.",
       },
       {
         question: "How are team permissions managed, and can individual work coexist with collaboration?",

@@ -57,5 +57,12 @@ If you run Clouisle, secure your secrets and infrastructure, configure authentic
 The license attached to the version you receive governs that version. Read the files shipped with the version you deploy; they define its code, notices, dependencies, documentation, and any additional applicable terms.
 For questions about our source or a self-hosted deployment, start with the Clouisle repository documentation and open an issue or discussion for the maintainers. For an external model, tool, or hosted service, follow that provider's agreement and support channel.`,
     },
+    {
+      id: "commercial-services",
+      title: "Commercial services",
+      content: `The open-source portion is licensed under GPLv3. Commercial services are governed by a separate service agreement.
+Scenario delivery and support, private-network deployment, compliance artifacts, custom development, and SLAs are defined in the service agreement, quotation, or statement of work you sign, which set out scope, response times, deliverables, acceptance, and fees.
+Those terms apply only to the commercial service concerned and do not alter the rights GPLv3 gives you in the open-source code.`,
+    },
   ],
 };
