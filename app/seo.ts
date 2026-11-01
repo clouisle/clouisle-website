@@ -136,6 +136,18 @@ export const pageSeoMetadata: Record<
         "private AI workspace",
       ],
     },
+    scenarios: {
+      title: "AI Scenarios for Real Teams",
+      description:
+        "Concrete Clouisle scenarios: internal knowledge Q&A, support triage, document review, data questions, engineering operations, and cross-system automation — each with the capabilities and metrics behind it.",
+      keywords: [
+        "AI use cases",
+        "enterprise AI scenarios",
+        "AI knowledge base use case",
+        "AI workflow automation use case",
+        "self-hosted AI deployment scenario",
+      ],
+    },
   },
   zh: {
     security: {
@@ -188,6 +200,18 @@ export const pageSeoMetadata: Record<
         "开源AI愿景",
         "人与AI协作",
         "私有化AI工作空间",
+      ],
+    },
+    scenarios: {
+      title: "企业 AI 落地场景",
+      description:
+        "Clouisle 的落地场景：内部知识问答、客服与工单分流、文档处理与审阅、数据分析问答、研发运维协作与跨系统流程自动化，每个场景都对应可用能力与衡量指标。",
+      keywords: [
+        "AI落地场景",
+        "企业AI应用场景",
+        "知识库问答场景",
+        "AI工作流自动化场景",
+        "私有化AI落地",
       ],
     },
   },

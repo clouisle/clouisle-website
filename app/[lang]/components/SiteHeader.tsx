@@ -10,6 +10,7 @@ type SiteHeaderProps = {
   homeHref: string;
   releaseHref: string;
   securityHref: string;
+  scenariosHref: string;
   localeSwitchHref: string;
   menuOpen: boolean;
   onToggleMenu: () => void;
@@ -24,6 +25,7 @@ export default function SiteHeader({
   homeHref,
   releaseHref,
   securityHref,
+  scenariosHref,
   localeSwitchHref,
   menuOpen,
   onToggleMenu,
@@ -37,6 +39,7 @@ export default function SiteHeader({
         </Link>
 
         <nav className="desktop-links" aria-label="Main navigation">
+          <Link href={scenariosHref} onClick={onCloseMenu}>{t.nav.scenarios}</Link>
           <Link href={releaseHref} onClick={onCloseMenu}>{t.nav.features}</Link>
           <Link href={securityHref} onClick={onCloseMenu}>{t.nav.security}</Link>
           <a href="https://docs.clouisle.asia" target="_blank" rel="noopener noreferrer" onClick={onCloseMenu}>{t.nav.docs}</a>
@@ -71,6 +74,7 @@ export default function SiteHeader({
 
       <nav id="mobile-navigation-menu" className="mobile-menu" aria-label="Main navigation">
         <div className="mobile-menu-links">
+          <Link href={scenariosHref} onClick={onCloseMenu}>{t.nav.scenarios}</Link>
           <Link href={releaseHref} onClick={onCloseMenu}>{t.nav.features}</Link>
           <Link href={securityHref} onClick={onCloseMenu}>{t.nav.security}</Link>
           <a href="https://docs.clouisle.asia" target="_blank" rel="noopener noreferrer" onClick={onCloseMenu}>{t.nav.docs}</a>

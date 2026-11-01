@@ -3,7 +3,7 @@ import { locales, type Locale } from "./i18n/translations";
 import { getReleaseArticles } from "./i18n/release/articles";
 import { absoluteUrl, localizedPath } from "./seo";
 
-const staticPaths = ["", "/about", "/help", "/privacy", "/terms", "/security", "/release-notes"];
+const staticPaths = ["", "/scenarios", "/about", "/help", "/privacy", "/terms", "/security", "/release-notes"];
 
 function sitemapAlternates(path: string) {
   return {

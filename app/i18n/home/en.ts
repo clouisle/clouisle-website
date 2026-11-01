@@ -4,6 +4,7 @@ export const en: HomeTranslations = {
   nav: {
     features: "What's New",
     security: "Security",
+    scenarios: "Scenarios",
     docs: "Docs",
   },
   mobile: {

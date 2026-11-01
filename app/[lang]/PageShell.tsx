@@ -59,6 +59,7 @@ export default function PageShell({
           homeHref={`/${lang}`}
           releaseHref={`/${lang}/release-notes`}
           securityHref={`/${lang}/security`}
+          scenariosHref={`/${lang}/scenarios`}
           localeSwitchHref={localeSwitchHref}
           menuOpen={menuOpen}
           onToggleMenu={() => setMenuOpen((open) => !open)}

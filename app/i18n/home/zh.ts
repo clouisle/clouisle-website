@@ -4,6 +4,7 @@ export const zh: HomeTranslations = {
   nav: {
     features: "新功能",
     security: "安全性",
+    scenarios: "落地场景",
     docs: "文档",
   },
   mobile: {

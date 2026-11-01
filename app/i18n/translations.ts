@@ -6,6 +6,8 @@ import { en as privacyEn } from "./privacy/en";
 import { zh as privacyZh } from "./privacy/zh";
 import { en as termsEn } from "./terms/en";
 import { zh as termsZh } from "./terms/zh";
+import { en as scenariosEn } from "./scenarios/en";
+import { zh as scenariosZh } from "./scenarios/zh";
 import { en as releaseEn } from "./release/en";
 import { zh as releaseZh } from "./release/zh";
 import { en as helpEn } from "./help/en";
@@ -20,6 +22,6 @@ export type { Locale, ReleaseArticle, Translations } from "./types";
 export { locales, hasLocale } from "./locale";
 
 export const translations: Record<Locale, Translations> = {
-  en: { ...homeEn, securityPage: securityEn, privacyPage: privacyEn, termsPage: termsEn, releaseNotes: releaseEn, helpPage: helpEn, aboutPage: aboutEn, notFoundPage: notFoundEn },
-  zh: { ...homeZh, securityPage: securityZh, privacyPage: privacyZh, termsPage: termsZh, releaseNotes: releaseZh, helpPage: helpZh, aboutPage: aboutZh, notFoundPage: notFoundZh },
+  en: { ...homeEn, securityPage: securityEn, privacyPage: privacyEn, termsPage: termsEn, scenariosPage: scenariosEn, releaseNotes: releaseEn, helpPage: helpEn, aboutPage: aboutEn, notFoundPage: notFoundEn },
+  zh: { ...homeZh, securityPage: securityZh, privacyPage: privacyZh, termsPage: termsZh, scenariosPage: scenariosZh, releaseNotes: releaseZh, helpPage: helpZh, aboutPage: aboutZh, notFoundPage: notFoundZh },
 };

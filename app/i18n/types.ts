@@ -4,6 +4,7 @@ export type HomeTranslations = {
   nav: {
     features: string;
     security: string;
+    scenarios: string;
     docs: string;
   };
   mobile: {
@@ -111,6 +112,31 @@ export type PrivacyPageTranslations = {
 };
 
 export type TermsPageTranslations = PrivacyPageTranslations;
+
+export type ScenariosPageTranslations = {
+  eyebrow: string;
+  title: string;
+  intro: string;
+  problemLabel: string;
+  howLabel: string;
+  metricsLabel: string;
+  scenarios: {
+    id: string;
+    title: string;
+    problem: string;
+    how: string[];
+    metrics: string[];
+  }[];
+  start: {
+    title: string;
+    steps: { title: string; description: string }[];
+  };
+  cta: {
+    title: string;
+    description: string;
+    action: string;
+  };
+};
 
 export type ReleaseHeading = { id: string; title: string };
 
@@ -284,6 +310,7 @@ export type Translations = HomeTranslations & {
   securityPage: SecurityPageTranslations;
   privacyPage: PrivacyPageTranslations;
   termsPage: TermsPageTranslations;
+  scenariosPage: ScenariosPageTranslations;
   releaseNotes: ReleaseNotesTranslations;
   helpPage: HelpPageTranslations;
   aboutPage: AboutPageTranslations;
