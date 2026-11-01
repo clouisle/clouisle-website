@@ -71,7 +71,7 @@ export const en: HelpPageTranslations = {
           {
             question: "Is Clouisle free to use?",
             answer:
-              "The core platform is open source under GPL-3.0. You can download, deploy, and customize it, and use it internally in commercial environments while complying with the license. Support and Enterprise plans add professional help and advanced capabilities.",
+              "The core platform is open source under GPL-3.0. You can download, deploy, and customize it, and use it internally in commercial environments while complying with the license. Deployment & Support and Enterprise Services add launch assurance, private-network delivery, and compliance help.",
             links: [
               { label: "GitHub repository", href: "https://github.com/clouisle/Clouisle" },
               { label: "Ask about plans", href: CONTACT_URL },
@@ -215,9 +215,9 @@ export const en: HelpPageTranslations = {
       },
       {
         tag: "SUPPORT FORM",
-        title: "Plans, licensing, and Enterprise",
+        title: "Plans, licensing, and Enterprise Services",
         description:
-          "Questions about commercial use, Support or Enterprise plans, SSO, compliance, or SLAs? Leave your details and we'll be in touch.",
+          "Questions about the license or commercial use, Deployment & Support, Enterprise Services, compliance, or SLAs? Leave your details and we'll be in touch.",
         action: "Talk to us",
         href: CONTACT_URL,
         primary: true,
