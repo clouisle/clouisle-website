@@ -153,7 +153,7 @@ export const en: HomeTranslations = {
         action: "Contact us",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
-          "Scoped deployment and onboarding guidance",
+          "Scoped deployment delivery: Compose / Kubernetes / Helm",
           "Response tiers and support channels",
           "Release upgrade escort and rollback plans",
           "Quarterly health checks and capacity guidance",
@@ -167,6 +167,7 @@ export const en: HomeTranslations = {
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
           "Private-network and offline deployment",
+          "Domestic-stack (Xinchuang) adaptation: local CPUs, OS, and databases",
           "Compliance artifacts: SBOM, dependency licenses, data flow",
           "Custom development with spec and acceptance criteria, per person-day",
           "Negotiated SLA, quarterly reviews, and admin training",

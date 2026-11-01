@@ -155,7 +155,7 @@ export const zh: HomeTranslations = {
         action: "联系我们",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
-          "固定范围的部署与接入指导",
+          "固定范围的部署实施：Compose / K8s / Helm",
           "响应级别与支持渠道",
           "版本升级护航与回滚预案",
           "季度健康检查与容量建议",
@@ -169,6 +169,7 @@ export const zh: HomeTranslations = {
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
           "内网与离线私有化交付",
+          "信创环境适配：国产 CPU、操作系统、数据库",
           "合规材料：SBOM、依赖许可、数据流",
           "定制开发：需求规格 + 验收，按人天",
           "专属 SLA、季度巡检与管理员培训",
