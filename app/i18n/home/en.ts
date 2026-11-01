@@ -175,7 +175,7 @@ export const en: HomeTranslations = {
           "Compliance artifacts: SBOM, dependency licenses, data flow",
           "Knowledge migration and retrieval tuning",
           "Agent and workflow design workshops",
-          "Custom development with spec and acceptance criteria, per person-day",
+          "Custom development: business system integrations, dedicated tools, and workflow extensions",
           "Full source delivery; the customer owns the deliverables and may use them freely",
           "Negotiated SLA, quarterly reviews, and team training",
         ],
