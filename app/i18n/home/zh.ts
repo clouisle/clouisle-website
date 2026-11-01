@@ -164,6 +164,7 @@ export const zh: HomeTranslations = {
           "效果验收：检索与答案质量评估",
           "环境交付：Compose / K8s / Helm",
           "上线后保障：响应渠道、升级护航与季度巡检",
+          "专业团队提供支持",
         ],
       },
       {
@@ -180,19 +181,10 @@ export const zh: HomeTranslations = {
           "定制开发：业务系统对接、专属工具与流程扩展",
           "完整源代码交付，客户拥有所有权与自由使用权",
           "专属 SLA、季度复盘与团队培训",
+          "专业团队提供支持",
         ],
       },
     ],
-    assurance: {
-      title: "商业服务由上海证韬信息科技有限公司提供",
-      items: [
-        { title: "主体明确", description: "服务合同、发票与交付验收均由公司主体签署。" },
-        { title: "响应可约定", description: "按环境数与响应级别约定支持窗口和升级路径。" },
-        { title: "交付可验收", description: "固定范围与验收标准，交付完整源码和部署文档。" },
-        { title: "长期可依赖", description: "版本升级、季度复盘与培训持续跟进。" },
-      ],
-      note: "Clouisle 为开源项目；企业服务与定制开发由上海证韬信息科技有限公司签约并提供。",
-    },
   },
   footer: {
     groups: [
