@@ -144,6 +144,7 @@ export const en: HomeTranslations = {
           "Every core capability in the public repository (GPL-3.0)",
           "Use commercially, modify, and redistribute",
           "Single-team default deployment, extensible on your own",
+          "Bilingual English and Simplified Chinese interface",
           "Documentation and community issue support",
         ],
       },
