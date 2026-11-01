@@ -59,6 +59,11 @@ export type HomeTranslations = {
       secondaryHref?: string;
       features: string[];
     }[];
+    assurance: {
+      title: string;
+      items: { title: string; description: string }[];
+      note: string;
+    };
   };
   footer: {
     groups: {

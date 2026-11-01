@@ -47,6 +47,18 @@ export default function PlansSection({ t }: { t: Translations }) {
             </article>
           ))}
         </Reveal>
+        <div className="pricing-assurance">
+          <h3>{t.plans.assurance.title}</h3>
+          <dl>
+            {t.plans.assurance.items.map((item) => (
+              <div key={item.title}>
+                <dt>{item.title}</dt>
+                <dd>{item.description}</dd>
+              </div>
+            ))}
+          </dl>
+          <p>{t.plans.assurance.note}</p>
+        </div>
       </div>
     </section>
   );

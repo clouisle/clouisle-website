@@ -183,6 +183,16 @@ export const zh: HomeTranslations = {
         ],
       },
     ],
+    assurance: {
+      title: "商业服务由上海证韬信息科技有限公司提供",
+      items: [
+        { title: "主体明确", description: "服务合同、发票与交付验收均由公司主体签署。" },
+        { title: "响应可约定", description: "按环境数与响应级别约定支持窗口和升级路径。" },
+        { title: "交付可验收", description: "固定范围与验收标准，交付完整源码和部署文档。" },
+        { title: "长期可依赖", description: "版本升级、季度复盘与培训持续跟进。" },
+      ],
+      note: "Clouisle 为开源项目；企业服务与定制开发由上海证韬信息科技有限公司签约并提供。",
+    },
   },
   footer: {
     groups: [

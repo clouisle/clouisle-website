@@ -181,6 +181,16 @@ export const en: HomeTranslations = {
         ],
       },
     ],
+    assurance: {
+      title: "Commercial services by Shanghai Zhengtao Information Technology Co., Ltd.",
+      items: [
+        { title: "A named counterparty", description: "Contracts, invoices, and acceptance are signed with the company." },
+        { title: "Response you agree to", description: "Support windows and escalation paths are set per environment and tier." },
+        { title: "Deliverables you can accept", description: "Fixed scope and acceptance criteria, with complete source and deployment docs." },
+        { title: "Built to last", description: "Upgrades, quarterly reviews, and training continue after launch." },
+      ],
+      note: "Clouisle is an open-source project. Enterprise services and custom development are contracted and delivered by Shanghai Zhengtao Information Technology Co., Ltd.",
+    },
   },
   footer: {
     groups: [
