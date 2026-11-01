@@ -117,6 +117,7 @@ export type ScenariosPageTranslations = {
   eyebrow: string;
   title: string;
   intro: string;
+  navigationLabel: string;
   problemLabel: string;
   howLabel: string;
   metricsLabel: string;
@@ -127,6 +128,11 @@ export type ScenariosPageTranslations = {
     how: string[];
     metrics: string[];
   }[];
+  governance: {
+    title: string;
+    items: { title: string; description: string }[];
+    link: string;
+  };
   start: {
     title: string;
     steps: { title: string; description: string }[];

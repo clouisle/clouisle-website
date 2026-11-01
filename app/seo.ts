@@ -139,7 +139,7 @@ export const pageSeoMetadata: Record<
     scenarios: {
       title: "AI Scenarios for Real Teams",
       description:
-        "Concrete Clouisle scenarios: internal knowledge Q&A, support triage, document review, data questions, engineering operations, and cross-system automation — each with the capabilities and metrics behind it.",
+        "Explore enterprise AI scenarios for knowledge, support, document and risk review, data analysis, engineering, automation, and content production, with suggested pilot measures.",
       keywords: [
         "AI use cases",
         "enterprise AI scenarios",
@@ -205,7 +205,7 @@ export const pageSeoMetadata: Record<
     scenarios: {
       title: "企业 AI 落地场景",
       description:
-        "Clouisle 的落地场景：内部知识问答、客服与工单分流、文档处理与审阅、数据分析问答、研发运维协作与跨系统流程自动化，每个场景都对应可用能力与衡量指标。",
+        "了解 Clouisle 在企业知识、客服、文档与风险审阅、数据分析、研发运维、流程自动化和内容制作中的应用，以及可用于试点的衡量指标。",
       keywords: [
         "AI落地场景",
         "企业AI应用场景",

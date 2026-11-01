@@ -2,106 +2,141 @@ import type { ScenariosPageTranslations } from "../types";
 
 export const en: ScenariosPageTranslations = {
   eyebrow: "SCENARIOS",
-  title: "Put AI into real work",
+  title: "AI at work",
   intro:
-    "AI earns its place in the work that repeats, not in a demo. Each scenario below is backed by capabilities that already ship, and each ends in something you can measure — not a concept, but a way of working you can deploy and accept.",
-  problemLabel: "What it solves",
-  howLabel: "How Clouisle does it",
-  metricsLabel: "What to measure",
+    "From knowledge Q&A to cross-system coordination, Clouisle brings knowledge bases, agents, and workflows to everyday business processes. Each scenario can be adapted to your data, systems, and approval requirements, with success measures agreed during a pilot.",
+  navigationLabel: "Explore scenarios",
+  problemLabel: "Business challenge",
+  howLabel: "How it works",
+  metricsLabel: "Suggested pilot measures",
   scenarios: [
     {
       id: "knowledge-qa",
       title: "Internal knowledge Q&A",
-      problem:
-        "Knowledge is scattered across documents, spreadsheets, and legacy systems, so newcomers ask the same questions and experienced people spend the day searching.",
+      problem: "Employee handbooks, product information, and policies are spread across files, making answers slow to find and verify.",
       how: [
-        "Bring PDF, DOCX, XLSX, and Markdown into the knowledge base",
-        "Hybrid vector and keyword retrieval with reranking and cited sources",
-        "Scope visibility by team and permission",
+        "Organize and import PDF, DOCX, XLSX, Markdown, and other supported files into a knowledge base",
+        "Use hybrid retrieval and reranking to find relevant material and provide sources for answers",
+        "Manage access to knowledge bases and related resources by team and role",
       ],
-      metrics: ["First-contact resolution", "Time to find an answer", "Repeat questions"],
+      metrics: ["Answer accuracy in sample reviews", "Average time to find an answer", "Repeat questions"],
     },
     {
       id: "support-triage",
       title: "Support and ticket triage",
-      problem:
-        "Tickets pile up on one or two people, answers diverge, and escalation depends on who happens to be online.",
+      problem: "Support teams repeatedly search for information while manual classification and escalation can lead to inconsistent responses.",
       how: [
-        "Agents answer from the knowledge base and tools, with sources",
-        "Workflows route by rule, with human approval at key steps",
-        "Feishu channel delivery, so notifications reach the right person",
+        "Help agents draft responses using authorized knowledge and tools",
+        "Connect ticket systems through APIs or webhooks to route requests and notify handlers",
+        "Configure human handoff and review; ticket updates depend on system interfaces and authorization",
       ],
-      metrics: ["First response time", "Auto-resolution rate", "Escalation rate"],
+      metrics: ["First response time", "Share of tickets escalated to people", "Response accuracy in sample reviews"],
     },
     {
       id: "document-review",
       title: "Document processing and review",
-      problem:
-        "Contracts, tenders, and reports are compared by hand, a document takes half a day, and omissions surface at the last minute.",
+      problem: "Teams spend time extracting information, checking requirements, and summarizing tenders, reports, and applications.",
       how: [
-        "Parse multiple formats into the knowledge base or a workflow",
-        "Run extraction, comparison, and summary scripts in the sandbox",
-        "Log human review steps so changes can be traced",
+        "Parse supported documents for use in a knowledge base or workflow",
+        "Use models and sandboxed scripts to assist with extraction, comparison, and summaries",
+        "Send results to business users for review and add workflow approvals at key steps",
       ],
-      metrics: ["Time per document", "Field extraction accuracy", "Rework rate"],
+      metrics: ["Time per document", "Field accuracy in sample reviews", "Review rework count"],
+    },
+    {
+      id: "compliance-review",
+      title: "Compliance and risk review",
+      problem: "Legal and risk teams must check contracts against policies and review lists while keeping up with changing guidance.",
+      how: [
+        "Organize authorized policies, contract templates, and review lists as searchable reference material",
+        "Assist with extracting clauses, comparing requirements, and identifying items for review",
+        "Have legal or risk staff confirm conclusions, with human approvals and audit records as needed",
+      ],
+      metrics: ["Time for initial review", "Omissions found in sample reviews", "Human review completion rate"],
     },
     {
       id: "data-answer",
       title: "Data questions and analysis",
-      problem:
-        "Business teams queue for numbers, the data team is buried in repeat requests, and definitions rarely match.",
+      problem: "Business teams wait for repeated data requests, while scattered definitions make results harder to verify.",
       how: [
-        "Read-only tools for PostgreSQL, MySQL, Redis, and MongoDB",
-        "Compute and shape results inside the sandbox",
-        "Model quotas and permissions follow team roles",
+        "Have business teams define metrics and configure read-only tools with appropriate data-source permissions",
+        "Connect PostgreSQL, MySQL, Redis, or MongoDB and use the sandbox to calculate and organize results",
+        "Have data owners review important results and maintain definitions and access permissions",
       ],
-      metrics: ["Queue time", "Self-service share", "Definition consistency"],
+      metrics: ["Average wait for data", "Repeat data requests", "Result accuracy in sample reviews"],
     },
     {
       id: "engineering-ops",
-      title: "Engineering and operations",
-      problem:
-        "Alert handling, change checks, and troubleshooting knowledge live with individuals and disappear when they move on.",
+      title: "Engineering knowledge and operations",
+      problem: "Documentation, troubleshooting experience, and change processes are scattered, leaving onboarding and incident handoffs dependent on a few people.",
       how: [
-        "HTTP and MCP tools connect internal systems",
-        "Workflows chain alerts, checks, and approvals",
-        "Skills imported from Git keep knowledge next to the code",
+        "Organize engineering documentation, runbooks, and troubleshooting records for onboarding and knowledge sharing",
+        "Connect existing systems through HTTP, MCP, or webhooks to coordinate alerts, checks, and notifications",
+        "Add human approval for critical changes; actions depend on available interfaces and authorization",
       ],
-      metrics: ["Mean time to resolve", "Repeated manual steps", "Handover cost"],
+      metrics: ["New hire time to find an answer", "Mean time to resolve incidents", "Repeated manual steps"],
     },
     {
       id: "cross-system",
       title: "Cross-system automation",
-      problem:
-        "The same data is copied between systems by hand, and approvals stall in email and chat.",
+      problem: "Processes such as purchase requests move information across systems, with staff manually following up on missing details and approvals.",
       how: [
-        "Workflows orchestrate multi-step tasks and human steps",
-        "Tools connect internal APIs and databases",
-        "Notifications and API keys join your existing systems",
+        "For example, coordinate purchase request checks, missing information, human approval, and notifications",
+        "Configure integrations and data transfers using available APIs, webhooks, and permissions",
+        "Route exceptions and critical actions to people before continuing according to business rules",
       ],
-      metrics: ["Process cycle time", "Manual touchpoints", "Exception rate"],
+      metrics: ["Request-to-approval time", "Manual actions per request", "Share returned for missing information"],
+    },
+    {
+      id: "content-generation",
+      title: "Business content production",
+      problem: "Marketing and business teams repeatedly assemble product information and prepare drafts for different channels.",
+      how: [
+        "Use authorized product materials and brand guidance as references for draft copy",
+        "Generate images or video with configured models and organize steps in a workflow",
+        "Have content owners review facts, brand expression, and usage rights before publication",
+      ],
+      metrics: ["Time to prepare a first draft", "Revision rounds per item", "Review approval rate"],
     },
   ],
+  governance: {
+    title: "Planning for enterprise rollout",
+    items: [
+      {
+        title: "Data and deployment",
+        description: "Choose a deployment environment and model services that fit your data requirements, and define sources, access, and external connections.",
+      },
+      {
+        title: "Access and approvals",
+        description: "Design access controls around teams, roles, SSO, and audit capabilities; keep people involved in reviewing critical results and actions.",
+      },
+      {
+        title: "Operations and evaluation",
+        description: "Agree on a baseline, measurement definitions, and owners before the pilot; monitor result quality, usage, and model consumption.",
+      },
+    ],
+    link: "Explore security and governance",
+  },
   start: {
     title: "How to start",
     steps: [
       {
-        title: "Pick one frequent scenario",
-        description: "Start with a process that repeats, produces a measurable result, and fails cheaply.",
+        title: "Choose a pilot process",
+        description: "Select a frequent process with manageable risk, and identify its owners, data sources, and success criteria.",
       },
       {
-        title: "Run a small pilot",
-        description: "Ship one or two scenarios first and test retrieval quality and workflow design on real questions.",
+        title: "Validate with a small group",
+        description: "Use real business examples to test knowledge quality, integrations, and human review against the pre-pilot baseline.",
       },
       {
-        title: "Stabilize, then expand",
-        description: "Turn what works into templates, then extend to adjacent teams and business lines.",
+        title: "Refine and expand",
+        description: "Adjust workflows and permissions based on the pilot, then agree on operations before expanding to other teams.",
       },
     ],
   },
   cta: {
-    title: "Land these scenarios in your business",
-    description: "Scenario Delivery & Support covers selection, the pilot, and rollout, starting from the first scenario.",
+    title: "Bring AI into your business workflows",
+    description: "Explore how Scenario Delivery & Support can help your team identify opportunities, validate a pilot, and roll out what works.",
     action: "Contact us",
   },
 };
