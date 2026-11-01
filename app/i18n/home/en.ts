@@ -158,7 +158,7 @@ export const en: HomeTranslations = {
           "First 1–3 scenarios delivered end to end",
           "Knowledge base build: cleanup, chunking, and permission mapping",
           "Org and permission rollout: SSO, teams, and role mapping",
-          "IM integration: Feishu and WeCom channels",
+          "Feishu integration: messaging channels and knowledge collection",
           "Acceptance: retrieval and answer-quality evaluation",
           "Environment delivery: Compose / Kubernetes / Helm",
           "Post-launch: response channels, upgrade escort, quarterly reviews",
