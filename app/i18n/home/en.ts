@@ -175,7 +175,7 @@ export const en: HomeTranslations = {
           "Knowledge migration and retrieval tuning",
           "Agent and workflow design workshops",
           "Custom development with spec and acceptance criteria, per person-day",
-          "Core shipped as GPLv3 with source; custom modules can be proprietary",
+          "Full source delivery; the customer owns the deliverables and may use them freely",
           "Negotiated SLA, quarterly reviews, and team training",
         ],
       },
