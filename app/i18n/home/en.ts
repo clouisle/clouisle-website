@@ -144,7 +144,7 @@ export const en: HomeTranslations = {
           "Every core capability in the public repository (GPL-3.0)",
           "Use commercially, modify, and redistribute",
           "Single-team default deployment, extensible on your own",
-          "Documentation and community issues; no response-time commitment",
+          "Documentation and community issue support",
         ],
       },
       {
@@ -157,7 +157,7 @@ export const en: HomeTranslations = {
           "Response tiers and support channels",
           "Release upgrade escort and rollback plans",
           "Quarterly health checks and capacity guidance",
-          "Covers the open-source edition; custom development excluded",
+          "Support scope covers the full open-source edition",
         ],
       },
       {
