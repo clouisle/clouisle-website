@@ -150,7 +150,7 @@ export const en: HomeTranslations = {
       },
       {
         name: "Deployment & Support",
-        description: "For teams already self-hosting that need launch assurance and a fallback.",
+        description: "For teams that need launch assurance and a fallback.",
         action: "Contact us",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [

@@ -152,7 +152,7 @@ export const zh: HomeTranslations = {
       },
       {
         name: "落地与支持",
-        description: "适合已自助部署，但需要上线保障与问题兜底的团队。",
+        description: "适合需要上线保障与问题兜底的团队。",
         action: "联系我们",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
