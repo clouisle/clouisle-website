@@ -127,7 +127,7 @@ export const zh: HomeTranslations = {
       {
         question: "开源版本能否商用，没有 AI 或 DevOps 团队能获得哪些支持？",
         answer:
-          "Clouisle 核心平台基于 GPL-3.0 开源，团队可以在遵守许可证的前提下下载、部署、定制并在内部商业环境中使用。可以从 Community 版本开始自助部署，也可以选择落地与支持获得部署接入指导、升级护航和问题排查；有内网、合规、多环境治理或流程适配要求的组织可以联系 Clouisle 评估企业服务。",
+          "Clouisle 核心平台基于 GPL-3.0 开源，团队可以在遵守许可证的前提下下载、部署、定制并在内部商业环境中使用。可以从社区版开始自助部署，也可以选择落地与支持获得部署接入指导、升级护航和问题排查；有内网、合规、多环境治理或流程适配要求的组织可以联系 Clouisle 评估企业服务。",
       },
     ],
   },
@@ -136,7 +136,7 @@ export const zh: HomeTranslations = {
     featuresTitle: "包含内容",
     items: [
       {
-        name: "Community",
+        name: "社区版",
         description: "适合能自助部署、自行运维的团队。",
         action: "立即开始",
         href: "https://docs.clouisle.asia/self-host",
