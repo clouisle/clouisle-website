@@ -70,7 +70,7 @@ export const zh: HelpPageTranslations = {
           {
             question: "Clouisle 可以免费使用吗？",
             answer:
-              "核心平台基于 GPL-3.0 开源。在遵守许可证的前提下，你可以下载、部署、定制，并在内部商业环境中使用。落地与支持、企业服务则提供上线保障、私有化交付与合规协助。",
+              "核心平台基于 GPL-3.0 开源。在遵守许可证的前提下，你可以下载、部署、定制，并在内部商业环境中使用。场景落地与支持、企业服务则提供场景实施、私有化交付与合规协助。",
             links: [
               { label: "GitHub 仓库", href: "https://github.com/clouisle/Clouisle" },
               { label: "咨询方案", href: CONTACT_URL },
@@ -212,7 +212,7 @@ export const zh: HelpPageTranslations = {
       {
         tag: "支持表单",
         title: "方案、许可与企业服务",
-        description: "关于开源许可与商业使用、落地与支持、企业服务、合规或 SLA 的问题？留下你的信息，我们会与你联系。",
+        description: "关于开源许可与商业使用、场景落地与支持、企业服务、合规或 SLA 的问题？留下你的信息，我们会与你联系。",
         action: "联系我们",
         href: CONTACT_URL,
         primary: true,

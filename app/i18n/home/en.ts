@@ -125,7 +125,7 @@ export const en: HomeTranslations = {
       {
         question: "Can the open-source edition be used commercially, and what support is available without a dedicated AI or DevOps team?",
         answer:
-          "The Clouisle core platform is released under GPL-3.0. Teams may download, deploy, customize, and use it internally in commercial environments while complying with the license. You can start with the Community edition, choose Deployment & Support for onboarding guidance, upgrade escort, and troubleshooting, or contact Clouisle to evaluate Enterprise Services for private-network, compliance, multi-environment, or process-fit requirements.",
+          "The Clouisle core platform is released under GPL-3.0. Teams may download, deploy, customize, and use it internally in commercial environments while complying with the license. You can start with the Community edition, choose Scenario Delivery & Support to get the first scenarios running, or contact Clouisle to evaluate Enterprise Services for private-network, compliance, multi-environment, or process-fit requirements.",
       },
     ],
   },
@@ -149,18 +149,19 @@ export const en: HomeTranslations = {
         ],
       },
       {
-        name: "Deployment & Support",
-        description: "For teams that need launch assurance and a fallback.",
+        name: "Scenario Delivery & Support",
+        description: "Start from real business processes and get the first AI scenarios running.",
         action: "Contact us",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
-          "Scoped deployment delivery: Compose / Kubernetes / Helm",
-          "Sandbox runtime provisioning and capability configuration",
-          "Model provider onboarding and quota configuration",
-          "Monitoring integration and quarterly health checks",
-          "Release upgrade escort and rollback plans",
-          "Response tiers and support channels",
-          "Support scope covers the full open-source edition",
+          "Scenario mapping: choose the first business processes to automate",
+          "First 1–3 scenarios delivered end to end",
+          "Knowledge base build: cleanup, chunking, and permission mapping",
+          "Org and permission rollout: SSO, teams, and role mapping",
+          "IM integration: Feishu and WeCom channels",
+          "Acceptance: retrieval and answer-quality evaluation",
+          "Environment delivery: Compose / Kubernetes / Helm",
+          "Post-launch: response channels, upgrade escort, quarterly reviews",
         ],
       },
       {
