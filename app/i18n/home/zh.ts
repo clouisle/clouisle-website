@@ -11,62 +11,62 @@ export const zh: HomeTranslations = {
     download: "联系我们",
   },
   hero: {
-    tagline: "想得到的 做得到的 都在这里",
+    tagline: "面向协同办公的 Team Agent",
     download: "预约演示",
     watchVideo: "观看视频",
   },
   useCases: {
-    title: "懂你所知\n更懂如何做到",
+    title: "不止个人提效\n更是 Team Agent",
     cases: [
       {
-        title: "从一句话开始，让事情有下一步。",
+        title: "Workflow 与 Agent Harness。",
         description:
-          "把目标交给智能体。它理解你的上下文，判断真正要做什么，调用合适的工具，让工作继续向前。",
+          "告别只会聊天的 Demo：Workflow 编排叠加可控 Agent Harness，安全沙箱执行、调用 Skills 与 MCP，关键节点人工审批。",
       },
       {
-        title: "重复的工作，不必再重复交接。",
+        title: "团队协同知识库与 Memory。",
         description:
-          "把智能体、工具和审批节点串成一条清晰的流程，让任务从触发到完成自动推进，过程始终可追踪。",
+          "把散落在文档、表格与飞书、微信的经验沉淀为团队知识库与 Memory，通过 Agentic RAG 混合检索可追溯，新人也能立刻上手。",
       },
       {
-        title: "不用翻遍资料，也能找到答案。",
+        title: "Personal Agent，代表你协作。",
         description:
-          "直接向文档、系统和业务知识提问，在需要的时候找到相关信息，让每个答案都建立在正确的上下文之上。",
+          "每人拥有懂自己上下文与 Memory 的专属 Personal Agent，既处理个人事务，更代表本人参与跨人交接，打破个人与团队断层。",
       },
     ],
   },
   features: {
-    title: "为你实际的工作方式而建",
+    title: "为团队协同办公而建",
     items: [
       {
-        label: "智能体",
+        label: "Agent Harness",
         title:
-          "向 Clouisle 交代一件事，它会读懂你的问题、查找相关知识、调用所需工具，再把结果带回来——不只是回答，而是把工作往前推进。",
+          "内置安全沙箱、Skills 技能包执行与人工审批，Agent 可直接跑脚本、处理文件并交付结果，而非只给文字建议。",
       },
       {
-        label: "知识库",
+        label: "团队知识库",
         title:
-          "把散落在文档、表格和手册里的内容交给 Clouisle，它们会变成随时可问、可引用的答案——不用再记得资料到底藏在哪个文件夹。",
+          "汇聚多格式文档、飞书与微信资料，支持 Agentic RAG 混合检索、重排与 Memory 沉淀，彻底告别知识散落与过时。",
       },
       {
-        label: "模型",
+        label: "多模型管理",
         title:
-          "为不同任务选最合适的模型，Clouisle 会把模型、参数和权限统一管好——不用为了换一个模型，把整个工作重新搭一遍。",
+          "在一个入口统一管控本地与云端模型及团队配额，按场景自由切换最优模型，无需重搭已有流程。",
       },
       {
-        label: "工具连接",
+        label: "MCP & 工具",
         title:
-          "接入你已经在使用的系统，Clouisle 就能从“知道该做什么”变成“真的去做”——查数据、处理文件、调用接口，都在同一件工作里完成。",
+          "连接内置工具、HTTP 接口、只读数据库、MCP 服务与 Skills，让 Agent 直接在团队现有业务系统里行动。",
       },
       {
-        label: "工作流",
+        label: "Workflow 编排",
         title:
-          "把一套做对过的流程画下来，Clouisle 就能在需要时自动跑起来——定时执行、收到请求就开始，或在每个关键步骤后继续往下走。",
+          "用直观的可视化画布串联 Agent、子流程、条件分支与审批节点，把跑通的业务固化为团队可复用的标准流程。",
       },
       {
-        label: "团队协作",
+        label: "Team & Personal Agent",
         title:
-          "把智能体、知识和流程交给整个团队，同时保留每个人该有的边界——谁能使用、谁能修改、发生过什么，都清楚可查。",
+          "告别不可控的个人工具：个人 Memory 与 Personal Agent 默认私有，在 RBAC、SSO 与审计护栏内无缝融入团队协同。",
       },
     ],
     inClouisle: "在 Clouisle 中",
@@ -89,9 +89,9 @@ export const zh: HomeTranslations = {
       "从产品定位、部署架构到模型、知识库、协作与商业支持，了解 Clouisle 如何适配不同团队的实际需求。",
     items: [
       {
-        question: "Clouisle 是什么，适合解决哪些问题？",
+        question: "Clouisle 是什么，相比个人 AI 工具或传统编排平台有什么不同？",
         answer:
-          "Clouisle 是一个面向团队的开源 AI 平台，把智能体、知识库、模型、工具连接和工作流放在同一处。它适合希望把 AI 接入真实业务、减少重复操作，并同时掌握数据与部署边界的个人开发者、创业团队和企业组织。",
+          "很多团队用个人 AI 很快，但知识无法沉淀、私有数据不敢上云、编排出来的流程也停留在对话 Demo。Clouisle 是面向协同办公的开源 Team Agent 平台，将可视化 Workflow 与可控 Agent Harness（沙箱执行、Skills、MCP、人工审批）、团队协同知识库与 Memory，以及每人专属的 Personal Agent 融为一体，在私有化与权限护栏内真正打通个人提效与团队协同。",
       },
 
       {
@@ -120,9 +120,9 @@ export const zh: HomeTranslations = {
           "智能体负责理解目标、规划步骤、检索知识和调用工具；工作流负责把明确流程编排为可重复执行的步骤。Clouisle 还可以对接内部 REST API、数据库查询与文件处理，通过 Skills 导入 Git 仓库，并通过 Webhook 接入现有自动化链路。",
       },
       {
-        question: "如何管理团队权限，个人工作能和团队协作共存吗？",
+        question: "如何管理团队权限，Personal Agent 如何与团队协作共存？",
         answer:
-          "可以。Clouisle 以团队作为唯一的资源边界，支持成员角色、RBAC、SSO、API Key、密钥管理和审计日志。个人会话、知识和草稿默认保持在个人范围内，准备好后再按权限共享到团队；智能体与工作流也可以使用独立的自动化身份。",
+          "Clouisle 以团队作为资源边界，支持成员角色、RBAC、SSO、API Key 与审计日志。个人会话、Memory 与草稿默认保持私有，准备好后再按权限共享到团队；Personal Agent 在你的授权边界内代表本人参与团队协作。",
       },
 
       {
@@ -133,56 +133,51 @@ export const zh: HomeTranslations = {
     ],
   },
   plans: {
-    title: "准备好把想法变成结果了吗？",
+    title: "把 Team Agent 引入你的团队",
     featuresTitle: "包含内容",
     items: [
       {
         name: "社区版",
-        description: "适合能自助部署、自行运维的团队。",
+        description: "适合具备自主部署与运维能力的团队，开箱体验完整核心能力。",
         action: "立即开始",
         href: "https://docs.clouisle.asia/self-host",
         secondaryAction: "喜欢 Clouisle？去 GitHub 点个 Star",
         secondaryHref: "https://github.com/clouisle/Clouisle",
         features: [
-          "公开仓库全部核心能力（GPL-3.0）",
-          "可商用、可修改、可再分发",
-          "默认单团队部署，可自行扩展",
-          "中英双语界面",
-          "文档与社区 issue 支持",
+          "开源仓库全部核心能力（GPL-3.0，可商用与二次开发）",
+          "完整 Workflow 编排、Agent Harness 与安全沙箱",
+          "团队协同知识库、Agentic RAG 与 Memory 沉淀",
+          "Personal Agent 与多模型配额管理",
+          "支持 Docker Compose / K8s 自托管与中英双语界面",
+          "官方文档与 GitHub 社区 Issue 支持",
         ],
       },
       {
         name: "场景落地与支持",
-        description: "从业务流程出发，把首批 AI 场景真正跑起来。",
+        description: "由 FDE 工程师协同业务团队，把首批 Team Agent 场景真正跑通上线。",
         action: "联系我们",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
-          "场景梳理：选定首批可自动化的业务流程",
-          "首批 1–3 个场景端到端上线",
-          "知识库构建：文档清洗、分块与权限映射",
-          "组织与权限落地：SSO、团队与角色映射",
-          "飞书接入：消息渠道与知识采集",
-          "效果验收：检索与答案质量评估",
-          "环境交付：Compose / K8s / Helm",
-          "上线后保障：响应渠道、升级护航与季度巡检",
-          "专业团队提供支持",
+          "FDE 工程师深度协同：从业务痛点梳理首批高价值场景",
+          "首批 1–3 个 Team Agent 与 Workflow 场景端到端上线",
+          "团队知识库与 Memory 构建：清洗、分块、权限映射与检索验收",
+          "组织与渠道打通：SSO、RBAC 角色权限及飞书 / 微信接入",
+          "生产环境交付：Docker Compose / Kubernetes / Helm",
+          "上线后保障：专属响应渠道、版本升级护航与季度巡检",
         ],
       },
       {
         name: "企业服务",
-        description: "适合有内网、合规、多环境治理与流程适配需求的组织。",
+        description: "配备专属 FDE 工程师，满足内网隔离、合规治理与深度定制需求。",
         action: "联系我们",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
-          "内网与离线私有化交付",
-          "信创环境适配：国产 CPU、操作系统、数据库",
-          "合规材料：SBOM、依赖许可、数据流",
-          "知识库迁移与检索调优",
-          "智能体与工作流设计工作坊",
-          "定制开发：业务系统对接、专属工具与流程扩展",
-          "完整源代码交付，客户拥有所有权与自由使用权",
-          "专属 SLA、季度复盘与团队培训",
-          "专业团队提供支持",
+          "专属 FDE（Forward Deployed Engineer）工程师全程跟进交付",
+          "内网离线私有化部署与信创适配（国产 CPU / OS / 数据库）",
+          "企业合规交付件：SBOM、依赖许可清单与完整数据流文档",
+          "深度定制开发：业务系统对接、专属 MCP / Skills 与流程扩展",
+          "完整源代码交付，客户拥有自主所有权与自由扩展权",
+          "Team Agent 实战工作坊、团队培训、专属 SLA 与季度复盘",
         ],
       },
     ],

@@ -7,14 +7,14 @@ export const en: AboutPageTranslations = {
     loadingLabel: "Loading Clouisle",
   },
   eyebrow: "ABOUT CLOUISLE / 2026",
-  title: "Committed to exploring how humans and AI work together.",
+  title: "Exploring human–AI collaboration in the Team Agent era.",
   intro:
-    "Clouisle is an open-source AI workspace for turning knowledge, decisions, and repeatable work into progress.",
+    "Clouisle is an open-source Team Agent platform for collaborative work—bringing Workflow orchestration & Agent Harness, shared team knowledge, and Personal Agents together.",
   location: "Built in the open",
   founded: "Since 2024",
   scrollLabel: "Scroll to explore",
   artIndex: "01 / 04",
-  artCaption: "CLOUISLE / OPEN SOURCE AI WORKSPACE",
+  artCaption: "CLOUISLE / OPEN-SOURCE TEAM AGENT PLATFORM",
   stamp: "CL / 01",
   corporate: {
     values: "Company values",

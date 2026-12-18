@@ -175,6 +175,7 @@ img { display: block; max-width: 100%; }
 .pricing-plan-secondary-action:hover { border-color: rgba(0,0,0,.2); color: var(--ink); background: rgba(0,0,0,.05); }
 .pricing-plan-secondary-action svg { flex: 0 0 auto; }
 .pricing-plan-features { margin-top: 40px; }
+.pricing-plan-features:has(+ .pricing-plan-secondary-action) { margin-bottom: 28px; }
 .pricing-plan-features h4 { display: flex; align-items: center; gap: 12px; margin: 0 0 25px; color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .08em; line-height: 1; text-transform: uppercase; white-space: nowrap; }
 .pricing-plan-features h4::before, .pricing-plan-features h4::after { content: ""; height: 1px; flex: 1; background: var(--line); }
 .pricing-plan-features ul { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }

@@ -11,62 +11,62 @@ export const en: HomeTranslations = {
     download: "Contact us",
   },
   hero: {
-    tagline: "Think it Do it All in one place",
+    tagline: "Team Agent for collaborative work",
     download: "Book a demo",
     watchVideo: "Watch the video",
   },
   useCases: {
-    title: "Know what you know\nknow how to do it.",
+    title: "Beyond solo chat.\nBuilt for Team Agents.",
     cases: [
       {
-        title: "Start with a sentence. Give the work a next step.",
+        title: "Workflow + Agent Harness.",
         description:
-          "Hand your goal to an agent. It understands your context, works out what really needs to happen, and calls on the right tools to keep the work moving.",
+          "Move past chat-only demos: pair visual Workflows with an Agent Harness—isolated sandboxes, Skills, MCP tools, and human approvals that deliver real work.",
       },
       {
-        title: "Repetitive work, without the repeated handoffs.",
+        title: "Team knowledge & Memory.",
         description:
-          "Thread agents, tools, and approval steps into one clear flow, so tasks move automatically from trigger to completion, traceable at every step.",
+          "Turn scattered docs, sheets, and Feishu or WeChat threads into shared knowledge and Memory—with Agentic RAG and traceable citations anyone can trust.",
       },
       {
-        title: "Find the answer without digging through everything.",
+        title: "A Personal Agent on your behalf.",
         description:
-          "Ask your documents, systems, and business knowledge directly, and surface the right context when you need it — so every answer is built on the right context.",
+          "Every member gets a Personal Agent grounded in their own context and Memory—handling daily tasks and representing them in team handoffs and collaboration.",
       },
     ],
   },
   features: {
-    title: "Built for how you actually work",
+    title: "Built for how teams collaborate",
     items: [
       {
-        label: "Agents",
+        label: "Agent Harness",
         title:
-          "Tell Clouisle what you need. It reads your question, finds the relevant knowledge, calls the tools it needs, and brings back the result — not just an answer, but the work moved forward.",
+          "Isolated sandboxes, SKILL.md execution, and human approvals let agents run scripts, process files, and deliver real artifacts—not just text.",
       },
       {
-        label: "Knowledge base",
+        label: "Team Knowledge",
         title:
-          "Hand Clouisle the content scattered across documents, spreadsheets, and manuals, and it becomes answers you can ask for and cite anytime — no more remembering which folder the material lives in.",
+          "Capture docs, Feishu, and WeChat threads into shared knowledge with Agentic RAG, reranking, and Memory so team context never goes stale.",
       },
       {
         label: "Models",
         title:
-          "Choose the best model for each task, and Clouisle manages models, parameters, and permissions in one place — no need to rebuild your whole setup just to switch a model.",
+          "Manage local and cloud models, defaults, and team token quotas in one place—switch models per task without rebuilding your workflows.",
       },
       {
-        label: "Tool connections",
+        label: "MCP & Tools",
         title:
-          "Connect the systems you already use, and Clouisle goes from knowing what to do to actually doing it — pulling data, handling files, and calling APIs within the same piece of work.",
+          "Connect built-in tools, HTTP APIs, read-only databases, MCP servers, and Skills so agents act directly inside your existing business systems.",
       },
       {
-        label: "Workflows",
+        label: "Workflow",
         title:
-          "Sketch a process you've gotten right once, and Clouisle runs it automatically when needed — on a schedule, the moment a request arrives, or step by step after each key milestone.",
+          "Turn proven processes into repeatable visual flows—composing agents, sub-workflows, branches, and approval gates triggered by schedules or webhooks.",
       },
       {
-        label: "Team collaboration",
+        label: "Team & Personal Agent",
         title:
-          "Share agents, knowledge, and workflows with the whole team while keeping everyone's boundaries — who can use what, who can change what, and what happened, all clearly traceable.",
+          "Replace unmanaged shadow AI: keep personal Memory and your Personal Agent private by default, collaborating across teams under RBAC, SSO, and audit logs.",
       },
     ],
     inClouisle: "in Clouisle",
@@ -89,9 +89,9 @@ export const en: HomeTranslations = {
       "From product scope and deployment architecture to models, knowledge, collaboration, and commercial support, see how Clouisle fits different teams.",
     items: [
       {
-        question: "What is Clouisle, and what problems does it solve?",
+        question: "What is Clouisle, and how is it different from chat tools or basic workflow builders?",
         answer:
-          "Clouisle is an open-source AI platform for teams that brings agents, knowledge bases, models, tool connections, and workflows together. It is for individual developers, growing teams, and enterprises that want to put AI into real business work, reduce repetitive operations, and keep control of their data and deployment boundaries.",
+          "Individual AI tools boost personal speed, yet leave team knowledge fragmented, shadow AI ungoverned, and workflows stuck at chat-only demos. Clouisle is an open-source Team Agent platform for collaborative work—combining visual Workflows and a controllable Agent Harness (sandboxed execution, Skills, MCP, approvals), shared team knowledge with Memory, and a Personal Agent for every member inside self-hosted security boundaries.",
       },
       {
         question: "How can Clouisle be deployed, and does it scale natively across nodes?",
@@ -119,9 +119,9 @@ export const en: HomeTranslations = {
           "Agents understand goals, plan steps, retrieve knowledge, and call tools; workflows turn defined processes into repeatable steps. Clouisle can also connect to internal REST APIs, database queries, and file processing, import Skills from Git repositories, and join existing automation through Webhooks.",
       },
       {
-        question: "How are team permissions managed, and can individual work coexist with collaboration?",
+        question: "How are team permissions managed, and how does Personal Agent fit in?",
         answer:
-          "Yes. Clouisle uses the team as the single resource boundary, with member roles, RBAC, SSO, API keys, secret management, and audit logs. Personal conversations, knowledge, and drafts stay in an individual scope by default and can be shared with a team when ready; agents and workflows can use dedicated automation identities.",
+          "Clouisle uses the team as the resource boundary, with member roles, RBAC, SSO, API keys, and audit logs. Personal conversations, Memory, and drafts stay private by default until shared, and your Personal Agent collaborates across the team within your authorized permissions.",
       },
       {
         question: "Can the open-source edition be used commercially, and what support is available without a dedicated AI or DevOps team?",
@@ -131,56 +131,51 @@ export const en: HomeTranslations = {
     ],
   },
   plans: {
-    title: "Ready to go from idea to outcome?",
+    title: "Bring Team Agents to your team",
     featuresTitle: "What's included",
     items: [
       {
         name: "Community",
-        description: "For teams that can self-deploy and operate it themselves.",
+        description: "For teams ready to self-host and operate the full open-source platform.",
         action: "Get started",
         href: "https://docs.clouisle.asia/self-host",
         secondaryAction: "Like Clouisle? Star us on GitHub",
         secondaryHref: "https://github.com/clouisle/Clouisle",
         features: [
-          "Every core capability in the public repository (GPL-3.0)",
-          "Use commercially, modify, and redistribute",
-          "Single-team default deployment, extensible on your own",
-          "Bilingual English and Simplified Chinese interface",
-          "Documentation and community issue support",
+          "Full open-source core (GPL-3.0, commercial use & customization)",
+          "Visual Workflow orchestration, Agent Harness & isolated sandbox",
+          "Collaborative team knowledge base, Agentic RAG & Memory",
+          "Personal Agent & multi-model quota management",
+          "Self-hosted via Docker Compose / Kubernetes with EN & ZH UI",
+          "Documentation and GitHub community issue support",
         ],
       },
       {
-        name: "Scenario Delivery & Support",
-        description: "Start from real business processes and get the first AI scenarios running.",
+        name: "Scenario Delivery",
+        description: "Work with our FDE engineers to ship your first Team Agent scenarios end to end.",
         action: "Contact us",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
-          "Scenario mapping: choose the first business processes to automate",
-          "First 1–3 scenarios delivered end to end",
-          "Knowledge base build: cleanup, chunking, and permission mapping",
-          "Org and permission rollout: SSO, teams, and role mapping",
-          "Feishu integration: messaging channels and knowledge collection",
-          "Acceptance: retrieval and answer-quality evaluation",
-          "Environment delivery: Compose / Kubernetes / Helm",
-          "Post-launch: response channels, upgrade escort, quarterly reviews",
-          "Delivered by a professional team",
+          "Forward Deployed Engineer (FDE) partnership to scope high-ROI workflows",
+          "End-to-end delivery of your first 1–3 Team Agent & Workflow scenarios",
+          "Team knowledge & Memory build: cleanup, chunking, permissions & evals",
+          "Org & channel rollout: SSO, RBAC, and Feishu / WeChat integrations",
+          "Production environment delivery: Docker Compose / Kubernetes / Helm",
+          "Post-launch care: direct response channel, upgrade escort & quarterly reviews",
         ],
       },
       {
         name: "Enterprise Services",
-        description: "For organizations with private-network, compliance, and process-fit requirements.",
+        description: "Dedicated FDE engineers for private networks, compliance, and deep customization.",
         action: "Contact us",
         href: "https://kcn74mk3dg4m.feishu.cn/share/base/form/shrcnJTjTbFSYWXmokJjGA3dLUf",
         features: [
-          "Private-network and offline deployment",
-          "Domestic-stack (Xinchuang) adaptation: local CPUs, OS, and databases",
-          "Compliance artifacts: SBOM, dependency licenses, data flow",
-          "Knowledge migration and retrieval tuning",
-          "Agent and workflow design workshops",
-          "Custom development: business system integrations, dedicated tools, and workflow extensions",
-          "Full source delivery; the customer owns the deliverables and may use them freely",
-          "Negotiated SLA, quarterly reviews, and team training",
-          "Delivered by a professional team",
+          "Dedicated Forward Deployed Engineer (FDE) embedded through delivery",
+          "Air-gapped / private-network deployment & domestic-stack adaptation",
+          "Compliance artifacts: SBOM, dependency licenses & data-flow documentation",
+          "Custom engineering: internal system integrations, MCP / Skills & workflows",
+          "Full source code delivery with complete customer ownership",
+          "Team Agent workshops, enablement training, negotiated SLA & quarterly reviews",
         ],
       },
     ],

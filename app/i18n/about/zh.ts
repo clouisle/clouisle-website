@@ -7,13 +7,14 @@ export const zh: AboutPageTranslations = {
     loadingLabel: "正在加载 Clouisle",
   },
   eyebrow: "关于 CLOUISLE / 2026",
-  title: "致力于人机协作方式探索与研究",
-  intro: "Clouisle 是一个开源 AI 工作空间，把知识、决策和可重复的工作变成持续向前的进展。",
+  title: "致力于探索 Team Agent 时代的人机协同",
+  intro:
+    "Clouisle 是面向协同办公的开源 Team Agent 平台，将 Workflow 编排与 Agent Harness、团队知识沉淀和 Personal Agent 融为一体，让知识、决策与协作持续向前。",
   location: "在开放中构建",
   founded: "始于 2024",
   scrollLabel: "向下探索",
   artIndex: "01 / 04",
-  artCaption: "CLOUISLE / 开源 AI 工作空间",
+  artCaption: "CLOUISLE / 开源 TEAM AGENT 平台",
   stamp: "CL / 01",
   corporate: {
     values: "我们的价值观",

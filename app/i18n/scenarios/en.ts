@@ -2,9 +2,9 @@ import type { ScenariosPageTranslations } from "../types";
 
 export const en: ScenariosPageTranslations = {
   eyebrow: "SCENARIOS",
-  title: "AI at work",
+  title: "Team Agents at work",
   intro:
-    "From knowledge Q&A to cross-system coordination, Clouisle brings knowledge bases, agents, and workflows to everyday business processes. Each scenario can be adapted to your data, systems, and approval requirements, with success measures agreed during a pilot.",
+    "From collaborative team knowledge and Workflow + Agent Harness execution to Personal Agents collaborating on each member's behalf, Clouisle embeds AI into everyday team operations. Each scenario can be adapted to your data, systems, and approval requirements, with success measures agreed during a pilot.",
   navigationLabel: "Explore scenarios",
   problemLabel: "Business challenge",
   howLabel: "How it works",
@@ -12,11 +12,11 @@ export const en: ScenariosPageTranslations = {
   scenarios: [
     {
       id: "knowledge-qa",
-      title: "Internal knowledge Q&A",
-      problem: "Employee handbooks, product information, and policies are spread across files, making answers slow to find and verify.",
+      title: "Collaborative team knowledge & Q&A",
+      problem: "Handbooks, product specs, meeting notes, and policies are scattered across files and chats, making team knowledge hard to compound and slow to verify.",
       how: [
-        "Organize and import PDF, DOCX, XLSX, Markdown, and other supported files into a knowledge base",
-        "Use hybrid retrieval and reranking to find relevant material and provide sources for answers",
+        "Collect PDF, DOCX, XLSX, Markdown, and Feishu/WeChat material into a shared team knowledge base and memory graph",
+        "Use hybrid RAG and reranking to surface relevant material with traceable citations",
         "Manage access to knowledge bases and related resources by team and role",
       ],
       metrics: ["Answer accuracy in sample reviews", "Average time to find an answer", "Repeat questions"],

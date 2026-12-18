@@ -16,8 +16,8 @@ type HeroProps = {
 export default function Hero({ t, lang = "en", onWatchVideo }: HeroProps) {
   const headingAriaLabel =
     lang === "zh"
-      ? "Clouisle 开源 AI 工作空间｜私有化部署智能体与工作流"
-      : "Clouisle - Open-Source AI Workspace for Private Deployment";
+      ? "Clouisle 开源 Team Agent 协同办公平台｜Workflow 编排与 Agent Harness"
+      : "Clouisle - Open-Source Team Agent Platform for Collaborative Work";
   return (
     <section className="hero" id="top">
       <SideRays className="hero-rays" />

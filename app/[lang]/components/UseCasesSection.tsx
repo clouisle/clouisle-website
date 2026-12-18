@@ -6,9 +6,9 @@ import type { Translations } from "../../i18n/translations";
 import { assetUrl } from "../../seo";
 
 const useCaseImages = [
-  assetUrl("case-agents.png"),
   assetUrl("case-workflows.png"),
   assetUrl("case-knowledge.png"),
+  assetUrl("case-agents.png"),
 ];
 
 export default function UseCasesSection({ t }: { t: Translations }) {

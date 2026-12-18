@@ -2,9 +2,9 @@ import type { ScenariosPageTranslations } from "../types";
 
 export const zh: ScenariosPageTranslations = {
   eyebrow: "落地场景",
-  title: "AI，融入工作",
+  title: "Team Agent，融入团队协同",
   intro:
-    "从知识问答到跨系统协作，Clouisle 的知识库、智能体和工作流可以帮助团队处理日常业务。以下场景可结合现有数据、系统与审批要求实施，并在试点中共同确定验收指标。",
+    "从团队知识沉淀、跨系统 Workflow 编排与 Agent Harness 执行，到每人专属的 Personal Agent 参与协作，Clouisle 帮助团队把 AI 真正嵌入日常办公。以下场景可结合现有数据、系统与审批要求实施，并在试点中共同确定验收指标。",
   navigationLabel: "浏览场景",
   problemLabel: "业务挑战",
   howLabel: "如何落地",
@@ -12,11 +12,11 @@ export const zh: ScenariosPageTranslations = {
   scenarios: [
     {
       id: "knowledge-qa",
-      title: "内部知识问答",
-      problem: "员工手册、产品资料和业务制度分散在不同文件中，查找和确认答案耗费时间。",
+      title: "团队协同知识沉淀与问答",
+      problem: "员工手册、产品资料、项目纪要和业务制度分散在文档与群聊中，团队经验难以复用，查找确认耗费时间。",
       how: [
-        "将 PDF、DOCX、XLSX、Markdown 等资料整理并导入知识库",
-        "通过混合检索与重排寻找相关资料，为回答提供参考来源",
+        "将 PDF、DOCX、XLSX、Markdown 及飞书/微信收集的资料持续沉淀到团队知识库与记忆图谱",
+        "通过混合检索（RAG）与重排寻找相关资料，为回答提供可追溯的参考来源",
         "按团队和角色管理知识库及相关资源的访问权限",
       ],
       metrics: ["抽检回答准确率", "平均查找时长", "重复提问量"],
